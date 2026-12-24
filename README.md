@@ -4,6 +4,8 @@ I'm a fourth-year Computer Engineering student at Sakarya University, based in I
 
 **Now building:** an AI security camera system you can search in plain language, my graduation project.
 
+**Program:** accepted to SAYZEK-ATP 2026–2027, Türkiye's academic thesis program for AI in the defense industry.
+
 **Contact:** [LinkedIn](https://www.linkedin.com/in/selim-altin/) or [dev.selim.altin@gmail.com](mailto:dev.selim.altin@gmail.com)
 
 ## Featured projects
