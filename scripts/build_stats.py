@@ -15,9 +15,9 @@ from xml.sax.saxutils import escape
 
 LOGIN = os.environ.get("GITHUB_REPOSITORY_OWNER", "SelimAltn")
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-# Markup, notebooks and build files would drown out the real code.
+# Markup, notebooks, database dumps and build files would drown out the real code.
 SKIP = {"HTML", "CSS", "SCSS", "Jupyter Notebook", "Makefile", "Batchfile",
-        "PowerShell", "Shell", "CMake", "Dockerfile", "TeX"}
+        "PowerShell", "Shell", "CMake", "Dockerfile", "TeX", "PLpgSQL", "TSQL"}
 # Each language keeps its color even when the ranking changes: (light, dark).
 COLORS = {"C#": ("#257de0", "#338ced"), "C++": ("#f47230", "#e76624"),
           "C": ("#00b894", "#00a888"), "Python": ("#f2a600", "#d28e05"),
