@@ -10,10 +10,10 @@ I'm a fourth-year Computer Engineering student at Sakarya University, based in I
 
 <table>
   <tr>
-    <td width="46%"><img src="assets/school-platform.jpg" alt="Student portal of the school platform on a laptop and a phone, in Arabic" /></td>
+    <td width="46%"><img src="assets/school-platform.jpg" alt="Student side of the Awael Model Schools platform: dashboard, courses, video lessons, homework and quizzes" /></td>
     <td valign="top">
-      <h3>School learning platform</h3>
-      <p>A full online learning system I designed and built alone, then sold and delivered to a real school. Students follow video lessons and live classes, hand in homework and take quizzes, while teachers and admins run it all from their own panels. It works in Arabic, Turkish and English and has about 1,000 automated tests. The code is private.</p>
+      <h3><a href="https://awaelmodelschools.com/?culture=en">Awael Model Schools learning platform</a></h3>
+      <p>A full online learning system I designed and built alone, then sold and delivered to Awael Model Schools. It is live at <a href="https://awaelmodelschools.com/?culture=en">awaelmodelschools.com</a>. Students follow their courses and video lessons, join live classes, hand in homework and take quizzes, while teachers and admins run it all from their own panels. It works in Arabic, Turkish and English and has about 1,000 automated tests. The code is private, and the picture shows demo data.</p>
       <p><code>C#</code> <code>ASP.NET Core 10</code> <code>EF Core</code> <code>SQL Server</code> <code>Azure</code></p>
     </td>
   </tr>
