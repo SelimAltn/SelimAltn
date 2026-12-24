@@ -18,6 +18,12 @@ jobs:
       # Step 1: Checkout the repository
       - name: Checkout Repository
         uses: actions/checkout@v3
+      # Draw the stats card from GitHub's own API. If this fails, the last card stays up.
+      - name: Generate stats card
+        continue-on-error: true
+        run: python3 scripts/build_stats.py dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       # Step 2: Generate the snake animations
       - name: Generate GitHub Contributions Snake Animations
         uses: Platane/snk@v3
@@ -38,5 +44,6 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
           publish_branch: output
+          keep_files: true
           # Optionally, you can set a custom commit message
           commit_message: "Update snake animation [skip ci]"
